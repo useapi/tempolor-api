@@ -22,7 +22,7 @@ Examples for the [TemPolor API](https://useapi.net/docs/api-tempolor-v1?utm_sour
 | **MIDI to song** | A song built on your own MIDI file | [POST /music/midi](https://useapi.net/docs/api-tempolor-v1/post-tempolor-music-midi?utm_source=github.com&utm_medium=referral&utm_campaign=tempolor-api) |
 | **Stem splitter** | Splits your own audio, such as an MP3, WAV or FLAC, into stems, with no charge per split on Pro and Ultra | [POST /music/stems-splitter](https://useapi.net/docs/api-tempolor-v1/post-tempolor-music-stems-splitter?utm_source=github.com&utm_medium=referral&utm_campaign=tempolor-api) |
 | **Downloads** | Every track as mp3, wav or a ZIP of its stems | [GET /music/download](https://useapi.net/docs/api-tempolor-v1/get-tempolor-music-download-job_id?utm_source=github.com&utm_medium=referral&utm_campaign=tempolor-api) |
-| **Webhooks** | `replyUrl` sends you the progress and the result of a job | [POST /music/song](https://useapi.net/docs/api-tempolor-v1/post-tempolor-music-song?utm_source=github.com&utm_medium=referral&utm_campaign=tempolor-api) |
+| **Webhooks** | `replyUrl` sends you the progress and the result of a job. Save the address once in your useapi.net account, and every job uses it | [POST /music/song](https://useapi.net/docs/api-tempolor-v1/post-tempolor-music-song?utm_source=github.com&utm_medium=referral&utm_campaign=tempolor-api) |
 
 TemPolor has switched voice cloning off, so new voice clones fail. To make songs in your own voice, use the [Mureka API](https://useapi.net/docs/api-mureka-v1?utm_source=github.com&utm_medium=referral&utm_campaign=tempolor-api) with the [`own-voice`](https://github.com/useapi/mureka-api/tree/main/own-voice) example.
 
@@ -141,7 +141,7 @@ Yes, through useapi.net, on the TemPolor subscription you already have. You get 
 
 ### How much does the TemPolor API cost?
 
-Through useapi.net, a song works out to about $0.005 on TemPolor Pro ($13.99 a month), and on Ultra ($29.99 a month) you pay only for the plan. TemPolor's own [developer API](https://platform.tempolor.com/docs/6665893m0) charges $0.04 for a song (as of December 2026). TemPolor sells Ultra with unlimited tracks, but it can stop an account after about 300 songs in a day, until midnight UTC. New songs then go to your other accounts. See the [Prices](https://useapi.net/prices?utm_source=github.com&utm_medium=referral&utm_campaign=tempolor-api#services=tempolor) page.
+Through useapi.net, a song works out to about $0.005 on TemPolor Pro ($13.99 a month), and on Ultra ($29.99 a month) you pay only for the plan. TemPolor's own [developer API](https://platform.tempolor.com/docs/6665893m0) charges $0.04 for a song (as of December 2026). TemPolor sells Ultra with unlimited tracks, but it can stop an account after about 300 songs in a day, until midnight UTC. New songs then go to your other accounts. See the [Prices](https://useapi.net/prices?utm_source=github.com&utm_medium=referral&utm_campaign=tempolor-api#services=tempolor) page. The [price calculator](https://useapi.net/prices?utm_source=github.com&utm_medium=referral&utm_campaign=tempolor-api#calculator) works out the cost of your own request.
 
 ### Is there a TemPolor API key?
 
